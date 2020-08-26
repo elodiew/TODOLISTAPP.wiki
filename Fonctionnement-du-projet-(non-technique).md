@@ -8,7 +8,7 @@ Avec cette application, vous pourrez :
 - [Éditer une tâche](#Editer-une-tâche)
 - [Supprimer une tâche](#Supprimer-une-tâche)
 - [Terminer une tâche](#terminer-une-tâche)
-- [Afficher toutes les tâches terminées](#Afficher toutes les tâches terminées)
+- [Afficher toutes les tâches terminées](#Afficher-toutes-les-tâches-terminées)
 - Afficher toutes les tâches actives
 - Supprimer toutes les tâches terminées
 - Toutes les tâches que vous ajoutez sont gardées en mémoire dans l'application. Vous pouvez donc quitter l'application et retrouver vos tâches lorsque vous revenez !
@@ -37,7 +37,7 @@ Attention : l'action de supprimer une tâche est irréversible.
 Vous pouvez à tout moment revenir en arrière et décocher une tâche si celle-ci n'est finalement pas terminée.
 
 ***
-### Afficher toutes les tâches terminées
+### Afficher-toutes-les-tâches-terminées
 
 ![Explications en vidéo 📹](https://avisrestaurant.elodie-devgirl.com/img/gif/completed-tache.gif)
 Pour afficher toutes les tâches que vous avez terminées, appuyez sur l'onglet Completed. Vous y verrez toutes vos tâches terminées.
