@@ -7,6 +7,8 @@ Liste des différentes améliorations apportées au code de l'application :
 *  [store.js - save() - Création des ID](#store-js)
 
 
+***
+
 ### Correction-des-bugs
 
 ### controller.js - addItem() - Faute de frappe.
