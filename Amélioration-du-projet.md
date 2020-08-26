@@ -13,6 +13,7 @@ Liste des différentes améliorations apportées au code de l'application :
 
 ### controller-js 
 controller.js - addItem() - Faute de frappe.
+
 Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode addItem() (adddItem()). 
 
 Ce bug empêchait tout simplement la création de nouvelles tâches.
@@ -40,9 +41,9 @@ Pour corriger celà, il est possible d'utiliser une méthode basée sur la gén�
 Voici la méthode save, améliorée :
 
     `save(updateData, callback, id) {
-    var data = JSON.parse(localStorage[this._dbName]);
-    var todos = data.todos;
-    callback = callback || function() {};
+         var data = JSON.parse(localStorage[this._dbName]);
+         var todos = data.todos;
+         callback = callback || function() {};
 
     // Si un ID a été renseigné, trouver l'item et mettre à jour chaque propriété
     if (id) {
