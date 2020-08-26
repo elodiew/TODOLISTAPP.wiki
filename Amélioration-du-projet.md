@@ -19,7 +19,7 @@ Liste des différentes améliorations apportées au code de l'application :
     * [view.js - _editItem() #80](#edit-item)
     * [view.js - _editItemDone() #101](#edit-item-done)
 
-* [Refactorisation de la méthode bind()](#refacto-bind)**
+* [Refactorisation de la méthode bind()](#refacto-bind)
      * [view.js - bind() #214](#bind)
 
 
