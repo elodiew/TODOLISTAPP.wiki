@@ -10,8 +10,8 @@ Avec cette application, vous pourrez :
 - [Terminer une tâche](#terminer-une-tâche)
 - [Afficher toutes les tâches terminées](#Afficher-toutes-les-tâches-terminées)
 - [Afficher toutes les tâches actives](#Afficher-toutes-les-tâches-actives)
-- Supprimer toutes les tâches terminées
-- Toutes les tâches que vous ajoutez sont gardées en mémoire dans l'application. Vous pouvez donc quitter l'application et retrouver vos tâches lorsque vous revenez !
+- [Supprimer toutes les tâches terminées](#Supprimer-toutes-les-tâches-terminées)
+. Toutes les tâches que vous ajoutez sont gardées en mémoire dans l'application. Vous pouvez donc quitter l'application et retrouver vos tâches lorsque vous revenez !
 
 ***
 ### Ajouter-une-tâche
@@ -46,3 +46,9 @@ Pour afficher toutes les tâches que vous avez terminées, appuyez sur l'onglet 
 ### Afficher-toutes-les-tâches-actives
 ![Explications en vidéo 📹](https://avisrestaurant.elodie-devgirl.com/img/gif/active-tache.gif)
 Pour afficher toutes les tâches encore actives, appuyez sur l'onglet Active. Vous y verrez toutes vos tâches actives.
+
+***
+### Supprimer-toutes-les-tâches-terminées
+![Explications en vidéo 📹](https://avisrestaurant.elodie-devgirl.com/img/gif/clear-completed.gif)Pour supprimer toutes les tâches terminées, cliquez sur Clear completed.
+
+Attention : cette action est irréversible.
