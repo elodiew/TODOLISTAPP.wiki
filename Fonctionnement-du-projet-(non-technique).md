@@ -21,7 +21,14 @@ Pour ajouter une tâche il vous suffit d'écrire quelque chose à faire dans le 
 
 ***
 ### Editer-une-tâche
-Editer une tâche
 Explications en vidéo 📹
+
 Pour éditer une tâche, double cliquez sur la tâche et commencez à éditer. Appuyer sur Entrée pour valider.
+
+***
+### Supprimer-une-tâche
+Explications en vidéo 📹
+Pour supprimer une tâche, passez le curseur de la souris sur la tache à supprimer et cliquez sur la croix qui apparait en face de votre tâche.
+
+Attention : l'action de supprimer une tâche est irréversible.
 
