@@ -27,3 +27,8 @@ Cet outil nous permet de réaliser un test encore plus fiable sur chaque applica
 - Sur Desktop
 
 - Performance / Best practices
+
+
+***
+## Résultats des relevés de performance
+
