@@ -11,3 +11,9 @@ Avec cette application, vous pourrez :
 - Afficher toutes les tâches actives
 - Supprimer toutes les tâches terminées
 - Toutes les tâches que vous ajoutez sont gardées en mémoire dans l'application. Vous pouvez donc quitter l'application et retrouver vos tâches lorsque vous revenez !
+
+***
+Ajouter une tâche
+Explications en vidéo 📹
+![Ajout d'une tâche](https://avisrestaurant.elodie-devgirl.com/img/gif/Ajout-tache.gif)
+Pour ajouter une tâche il vous suffit d'écrire quelque chose à faire dans le champ What needs to be done ? et d'appuyer sur la touche Entrée. La tâche s'ajoute ensuite à votre liste existante.
