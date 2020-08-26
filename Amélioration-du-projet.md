@@ -6,6 +6,10 @@ Liste des différentes améliorations apportées au code de l'application :
 *  [controller.js - addItem() - Faute de frappe](#controller-js)
 *  [store.js - save() - Création des ID](#store-js)
 
+2 [Simplification du code](#simplification-code)
+* [Suppression code inutile](#supp-code-inutile)
+
+
 
 ***
 
@@ -69,4 +73,12 @@ Pour corriger celà, il est possible d'utiliser une méthode basée sur la gén�
 }`
 
 
-***
+*** 
+### simplification-code
+
+### supp-code-inutile
+Suppression code inutile
+
+
+
+
