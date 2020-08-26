@@ -2,6 +2,8 @@
 ![](https://avisrestaurant.elodie-devgirl.com/img/TODOLISTAPP.png)
 
 **Sommaire**
+
+***
 Fonctionnement du projet (non technique)
 Ajouter une tâche
 Supprimer une tâche
