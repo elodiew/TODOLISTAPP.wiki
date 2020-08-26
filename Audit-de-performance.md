@@ -56,9 +56,14 @@ Cet outil nous permet de réaliser un test encore plus fiable sur chaque applica
 Par défaut, notre application ne charge pas de publicité.
 
 
-
-
 ![TODOLIST](https://avisrestaurant.elodie-devgirl.com/img/audit_img/TODOLIST.png)
 
+***
 
-![TODOLIST](https://avisrestaurant.elodie-devgirl.com/img/audit_img/TODOLIST.png)
+## Relevés de performance avec l'outil "Audit" de Chrome Dev Tools
+
+Pour visualiser les résultats des tests de performance réalisés par Google, vous pouvez suivre les liens suivants :
+
+[todolistme.net (avec pub)](https://avisrestaurant.elodie-devgirl.com/audit/todolistme.net-AVEC-PUB)
+[todolistme.net (sans pub)](https://avisrestaurant.elodie-devgirl.com/audit/todolistme.net-SANS-PUB)
+[TODOLIST APP](https://avisrestaurant.elodie-devgirl.com/audit/Todolist.html)
