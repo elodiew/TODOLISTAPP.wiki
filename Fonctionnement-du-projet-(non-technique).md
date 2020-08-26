@@ -4,8 +4,7 @@ Une to-do-list est une liste de tâche. Cette application vous permet de renseig
 
 Avec cette application, vous pourrez :
 
-- Ajouter une tâche
-### Ajouter-une-tâche
+[Ajouter une tâche](#Ajouter-une-tâche)
 - Supprimer une tâche
 - Terminer une tâche
 - Afficher toutes les tâches terminées
@@ -18,7 +17,7 @@ Avec cette application, vous pourrez :
 Explications en vidéo 📹
 Pour ajouter une tâche il vous suffit d'écrire quelque chose à faire dans le champ What needs to be done ? et d'appuyer sur la touche Entrée. La tâche s'ajoute ensuite à votre liste existante.
 
-[Ajouter une tâche](#Ajouter-une-tâche)
+
 
 ### Ajouter-une-tâche
 
