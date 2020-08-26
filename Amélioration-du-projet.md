@@ -88,7 +88,7 @@ L'amélioration ici a été de supprimer la boucle forEach qui servait simplemen
 
 Au lieu de ça, nous avons ajouté ce console.log directement dans la méthode remove du modèle. Grâce à cette amélioration, nous économisons une boucle et un traitement inutile.
 
-###remove-item
+### remove-item
 controller.js - removeItem() #158
 
 Code initial :
