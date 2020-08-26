@@ -37,3 +37,7 @@ Cet outil nous permet de réaliser un test encore plus fiable sur chaque applica
 **Avec la publicité**
 
 ![TODOLISTME AVEC PUB](https://avisrestaurant.elodie-devgirl.com/img/audit_img/todolistme.net-AVEC-PUB.png)
+
+**Sans la publicité**
+
+![TODOLISTME SANS PUB](https://avisrestaurant.elodie-devgirl.com/img/audit_img/todolistme.net-SANS-PUB.png)
