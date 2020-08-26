@@ -12,7 +12,8 @@ Après chaque test de performance, chaque application est rechargée entièremen
 
 Concernant l'application todolistme.net, nous avons aussi réalisé des tests avec et sans bloqueur de publicité. En effet, nous nous sommes rendu compte que les ressources transférées sur le site pour charger la publicité étaient assez important (chargement infini), ce qui impacte tous les facteurs de performances du site.
 
-**Bonus :** relevés de performance avec l'outil "Lighthouse" de Google Dev Tools
+**Bonus :** relevés de performance avec l'outil "**Lighthouse**" de Google Dev Tools
+
 Pour compléter nos données, nous avons aussi effectué un test sur chaque application (+ un avec bloqueur de pub pour todolistme.net) avec l'outil d'Audits de Chrome dev tools.
 
 Grâce à ces données, nous allons pouvoir allez plus loin dans notre audit afin d'optimiser notre application.
@@ -21,6 +22,8 @@ Cet outil nous permet de réaliser un test encore plus fiable sur chaque applica
 
 **Paramètres de l'audit google :**
 
-Throttling : Connexion 4G optimale
-Sur Desktop
-Performance / Best practices
+- Throttling : Connexion 4G optimale
+
+- Sur Desktop
+
+- Performance / Best practices
