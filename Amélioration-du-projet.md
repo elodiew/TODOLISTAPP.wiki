@@ -9,7 +9,7 @@ Liste des différentes améliorations apportées au code de l'application :
 2 [Simplification du code](#simplification-code)
 * [Suppression code inutile](#supp-code-inutile)
 * [Boucle inutile](#boucle-inutile)
-
+* * [controller.js - removeItem() #158](#remove-item)
 
 
 ***
@@ -88,6 +88,7 @@ L'amélioration ici a été de supprimer la boucle forEach qui servait simplemen
 
 Au lieu de ça, nous avons ajouté ce console.log directement dans la méthode remove du modèle. Grâce à cette amélioration, nous économisons une boucle et un traitement inutile.
 
+###remove-item
 controller.js - removeItem() #158
 
 Code initial :
