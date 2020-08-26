@@ -51,4 +51,14 @@ Cet outil nous permet de réaliser un test encore plus fiable sur chaque applica
 ***
 ### TODOLIST
 
+**Notre application**
+
+Par défaut, notre application ne charge pas de publicité.
+
+
+
+
+![TODOLIST](https://avisrestaurant.elodie-devgirl.com/img/audit_img/TODOLIST.png)
+
+
 ![TODOLIST](https://avisrestaurant.elodie-devgirl.com/img/audit_img/TODOLIST.png)
