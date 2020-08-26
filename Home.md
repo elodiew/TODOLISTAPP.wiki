@@ -4,8 +4,8 @@
 **Sommaire**
 
 ***
-> - [Fonctionnement du projet (non technique)](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique))
-> > - [Ajouter une tâche](#Ajouter-une-tâche)
+ -[Fonctionnement du projet (non technique)](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique))
+> - [Ajouter une tâche](#Ajouter-une-tâche)
 
 - Ajouter une tâche
 - Supprimer une tâche
