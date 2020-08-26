@@ -65,5 +65,7 @@ Par défaut, notre application ne charge pas de publicité.
 Pour visualiser les résultats des tests de performance réalisés par Google, vous pouvez suivre les liens suivants :
 
 [todolistme.net (avec pub)](https://avisrestaurant.elodie-devgirl.com/audit/todolistme.net-AVEC-PUB)
+
 [todolistme.net (sans pub)](https://avisrestaurant.elodie-devgirl.com/audit/todolistme.net-SANS-PUB)
+
 [TODOLIST APP](https://avisrestaurant.elodie-devgirl.com/audit/Todolist.html)
