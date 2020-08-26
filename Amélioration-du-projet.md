@@ -36,9 +36,9 @@ store.js - save() - Création des ID
 
 La création des ID n'est pas un bug mais pourrait le devenir car la façon de créer l'identifiant ne le rend pas unique. Et si deux identifiants étaient amenés à être identique, il y aurait un bug.
 
-Pour corriger celà, il est possible d'utiliser une méthode basée sur la génération de date. On utilisera ici la méthode Date.now() qui renvoie le nombre de millisecondes écoulées depuis le 1er Janvier 1970. Cet identifiant est donc unique !
+Pour corriger celà, il est possible d'utiliser une méthode basée sur la génération de date. On utilisera ici la méthode **Date.now()** qui renvoie le nombre de millisecondes écoulées depuis le 1er Janvier 1970. Cet identifiant est donc unique !
 
-Voici la méthode save, améliorée :
+**Voici la méthode save, améliorée :**
 
     `save(updateData, callback, id) {
          var data = JSON.parse(localStorage[this._dbName]);
