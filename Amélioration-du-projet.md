@@ -87,44 +87,44 @@ L'amélioration ici a été de supprimer la boucle forEach qui servait simplemen
 Au lieu de ça, nous avons ajouté ce console.log directement dans la méthode remove du modèle. Grâce à cette amélioration, nous économisons une boucle et un traitement inutile.
 
 controller.js - removeItem() #158
+
 Code initial :
 
 
-    `Controller.prototype.editItemSave = function (id, title) {
-		var self = this;
+    `Controller.prototype.removeItem = function (id) {
+        var self = this;
+        var items;
+        self.model.read(function(data) {
+            items = data;
+    });
 
-		while (title[0] === " ") {
-			title = title.slice(1);
-		}
+    items.forEach(function(item) {
+        if (item.id === id) {
+            console.log("Element with ID: " + id + " has been removed.");
+        }
+    });
 
-		while (title[title.length-1] === " ") {
-			title = title.slice(0, -1);
-		}
+    self.model.remove(id, function () {
+        self.view.render('removeItem', id);
+    });
 
-		if (title.length !== 0) {
-			self.model.update(id, {title: title}, function () {
-				self.view.render('editItemDone', {id: id, title: title});
-			});
-		} else {
-			self.removeItem(id);
-		}
-	};
+    self._filter();
+};
 `
 
-Code améliorer:
+Code amélioré:
 
     `removeItem(id) {
-			let self = this;
-			let items;
-			self.model.read(function (data) {
-				items = data;
-			});
+        var self = this;
+        var items;
+        self.model.read(function(data) {
+          items = data;
+    });
 
-			self.model.remove(id, function () {
-				self.view.render('removeItem', id);
-				console.log("Element with ID: " + id + " has been removed.");
-			});
-
-			self._filter();
-		};`
+    self.model.remove(id, function() {
+        self.view.render('removeItem', id);
+        console.log('Element with ID: ' + id + ' has been removed.');
+    });
+    self._filter();
+}`
 
