@@ -36,7 +36,7 @@ Cet outil nous permet de réaliser un test encore plus fiable sur chaque applica
 
 **Avec la publicité**
 
-![TODOLISTME AVEC PUB](https://avisrestaurant.elodie-devgirl.com/img/audit_img/todolistme.net-AVEC-PUB.png)
+![TODOLISTME AVEC PUB](https://todolistapp.elodie-devgirl.com/img/audit_img/todolistme.net-AVEC-PUB.png)
 
 
 ***
@@ -45,7 +45,7 @@ Cet outil nous permet de réaliser un test encore plus fiable sur chaque applica
 
 **Sans la publicité**
 
-![TODOLISTME SANS PUB](https://avisrestaurant.elodie-devgirl.com/img/audit_img/todolistme.net-SANS-PUB.png)
+![TODOLISTME SANS PUB](https://todolistapp.elodie-devgirl.com/img/audit_img/todolistme.net-SANS-PUB.png)
 
 
 ***
@@ -56,7 +56,7 @@ Cet outil nous permet de réaliser un test encore plus fiable sur chaque applica
 Par défaut, notre application ne charge pas de publicité.
 
 
-![TODOLIST](https://avisrestaurant.elodie-devgirl.com/img/audit_img/TODOLIST.png)
+![TODOLIST](https://todolistapp.elodie-devgirl.com/img/audit_img/TODOLIST.png)
 
 ***
 
@@ -64,11 +64,11 @@ Par défaut, notre application ne charge pas de publicité.
 
 Pour visualiser les résultats des tests de performance réalisés par Google, vous pouvez suivre les liens suivants :
 
-[todolistme.net (avec pub)](https://avisrestaurant.elodie-devgirl.com/audit/todolistme.net-AVEC-PUB)
+[todolistme.net (avec pub)](https://todolistapp.elodie-devgirl.com/audit/todolistme.net-AVEC-PUB)
 
-[todolistme.net (sans pub)](https://avisrestaurant.elodie-devgirl.com/audit/todolistme.net-SANS-PUB)
+[todolistme.net (sans pub)](https://todolistapp.elodie-devgirl.com/audit/todolistme.net-SANS-PUB)
 
-[TODOLIST APP](https://avisrestaurant.elodie-devgirl.com/audit/Todolist.html)
+[TODOLIST APP](https://todolistapp.elodie-devgirl.com/audit/Todolist.html)
 
 
 ***
