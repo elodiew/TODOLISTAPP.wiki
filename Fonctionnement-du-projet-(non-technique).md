@@ -26,8 +26,7 @@ Pour éditer une tâche, double cliquez sur la tâche et commencez à éditer. A
 
 ***
 ### Supprimer-une-tâche
-Explications en vidéo 📹
-Pour supprimer une tâche, passez le curseur de la souris sur la tache à supprimer et cliquez sur la croix qui apparait en face de votre tâche.
+![Explications en vidéo 📹](https://avisrestaurant.elodie-devgirl.com/img/gif/supp-tache.gif)Pour supprimer une tâche, passez le curseur de la souris sur la tache à supprimer et cliquez sur la croix qui apparait en face de votre tâche.
 
 Attention : l'action de supprimer une tâche est irréversible.
 
