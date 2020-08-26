@@ -11,7 +11,7 @@ Avec cette application, vous pourrez :
 - [Afficher toutes les tâches terminées](#Afficher-toutes-les-tâches-terminées)
 - [Afficher toutes les tâches actives](#Afficher-toutes-les-tâches-actives)
 - [Supprimer toutes les tâches terminées](#Supprimer-toutes-les-tâches-terminées)
-***
+
 Toutes les tâches que vous ajoutez sont gardées en mémoire dans l'application. Vous pouvez donc quitter l'application et retrouver vos tâches lorsque vous revenez !
 
 ***
