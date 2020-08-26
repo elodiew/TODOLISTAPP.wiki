@@ -83,8 +83,8 @@ Suppression code inutile
 
 Nous avons ici fait des améliorations au niveau de la synthaxe du code. Dans tous les cas, le projet fonctionne mais nos changements améliorent la qualité du code.
 
+## Une boucle inutile
 ### boucle-inutile
-Une boucle inutile
 L'amélioration ici a été de supprimer la boucle forEach qui servait simplement à afficher un console.log de l'élément supprimé.
 
 Au lieu de ça, nous avons ajouté ce console.log directement dans la méthode remove du modèle. Grâce à cette amélioration, nous économisons une boucle et un traitement inutile.
@@ -138,6 +138,7 @@ controller.js - removeItem() #158
 
 ***
 
+## Conditions amélioré
 ### conditions-ameliorer
 
 Les 5 cas suivant présentent une amélioration de la syntaxe du code. Au lieu d'utiliser une condition pour effectuer un simple return, nous allons utiliser une condition dans tous le code. C'est une manière plus logique de faire.
