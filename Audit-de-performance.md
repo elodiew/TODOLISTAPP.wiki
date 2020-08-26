@@ -69,3 +69,42 @@ Pour visualiser les résultats des tests de performance réalisés par Google, v
 [todolistme.net (sans pub)](https://avisrestaurant.elodie-devgirl.com/audit/todolistme.net-SANS-PUB)
 
 [TODOLIST APP](https://avisrestaurant.elodie-devgirl.com/audit/Todolist.html)
+
+
+***
+
+### Conclusions
+
+Nos résultats ainsi que les comptes rendu de l'outil "**Lighthouse**" de Google nous permettent de montrer que le site **todolistme.net** est beaucoup moins performant que notre application. Néanmoins, tous les résultats présentés ici sont à nuancer car la pub présente sur le site **todolistme.net** joue un rôle important sur la performance du site. Pour cela, nous avons réaliser deux tests sur le site **todolistme.net** : avec et sans pub (à l'aide d'un bloqueur de publicité).
+
+**todolistme.net : pub vs sans pub**
+
+Les résultats sont ici logiques : le chargement de la page est beaucoup plus rapide sur le site quand les pubs ne sont pas chargées.
+
+Au niveau de nos résultats, nous avons observé que le chargement total des ressources étaient "infini" quand le site chargeait les pubs. Cela est du au fait que la publicité n'est pas bien optimisée.
+
+Dans le cas d'une application légère comme la todolist, cela n'impacte pas forcément le chargement du DOM et de l'application. Néanmoins, sur une application complexe, cela peut s'avérer contraignant pour exécuter des requêtes en fonction du comportement des utilisateurs.
+
+**todolistme.net (sans pub) vs. todolistapp**
+
+Au vu de nos résultats, il était plus logique de comparer nos deux applications en bloquant la publicité sur **todolistme.net**, afin de se rapprocher au maximum du comportement actuel de notre application.
+
+**Format des images:**
+
+Le format des images n'est pas bon sur le site todolistme.net. Il faut faire attention à utiliser les bons formats d'image tel que PNG ou JPEG afin de bénéficier d'une meilleur compression des images, et donc d'optimiser le poids des ressources chargées.
+
+**Traitements des sources js et css:**
+
+D'une application à l'autre, les sources js et css pourraient être optimisées. Pour commencer, le javascript et le css ne sont pas minifiés. Lors du passage en production d'une application, il est essentiel de minifier les fichiers javascript et css afin d'optimiser, une nouvelle fois, le poids des ressources chargées.
+
+Concrètement la minification d'un fichier permet de supprimer les espaces et les sauts de ligne entre les lignes de code et réduire la longueur des variables. Le code devient incompréhensible, c'est pour cela qu'il faut seulement le faire lorsqu'une application est entièrement fonctionnelle.
+
+**HTTPS:**
+
+Un point faible des deux applications est qu'elle ne charge pas dans un canal sécurisé comme le https. Il n'est pas forcément nécessaire de passer toutes les applications et sites en https mais dans le cas où on traite et enregistre des todos qui peuvent comporter des données sensibles (mot de passe, email etc...), il est nécessaire de charger les ressources sur un canal sécurisé.
+
+**jQuery:**
+
+Sur l'application todolistme.net, la version de jQuery utilisé est obsolète et contient des failles de sécurité. C'est encore une fois contraignant par rapport à la gestion des données sensibles des utilisateurs.
+
+Cela nous permet d'introduire dans cet audit le concept de gestion des paquets utilisé dans une application. Une fois en production, une application doit toujours être surveillée pour maintenir à jour les versions des librairies js ou css utilisées. C'est déjà le cas sur notre application, qui est construite avec la gestion des dépendances de NodeJS.
