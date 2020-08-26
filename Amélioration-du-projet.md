@@ -133,10 +133,11 @@ controller.js - removeItem() #158
 }`
 
 
-Des conditions améliorées
+### conditions-ameliorer
 
 Les 5 cas suivant présentent une amélioration de la syntaxe du code. Au lieu d'utiliser une condition pour effectuer un simple return, nous allons utiliser une condition dans tous le code. C'est une manière plus logique de faire.
 
-controller.js - addItem() #86
+### add-item
+controller.js - addItem() #97
 
 **Code initial :**
