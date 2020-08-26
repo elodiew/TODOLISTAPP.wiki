@@ -12,6 +12,8 @@ Liste des différentes améliorations apportées au code de l'application :
 * * [controller.js - removeItem() #158](#remove-item)
 * [Des conditions améliorées](#conditions-ameliorer)
 * * [controller.js - addItem() #97](#add-item)
+* * [store.js - find() #36](#find)
+
 
 ***
 
@@ -178,3 +180,44 @@ controller.js - addItem() #97
 }`
 
 ***
+
+### find
+store.js - find() #36
+
+**Code initial :**
+
+    `Store.prototype.find = function (query, callback) {
+        if (!callback) {
+           return;
+    }
+
+     var todos = JSON.parse(localStorage[this._dbName]).todos;
+
+     callback.call(this, todos.filter(function (todo) {
+         for (var q in query) {
+            if (query[q] !== todo[q]) {
+                return false;
+            }
+        }
+        return true;
+    }));
+};`
+
+**Code amélioré :**
+
+    `find(query, callback) {
+        if (callback) {
+            var todos = JSON.parse(localStorage[this._dbName]).todos;
+            callback.call(
+            this,
+            todos.filter(function(todo) {
+                for (var q in query) {
+                    if (query[q] !== todo[q]) {
+                        return false;
+                    }
+                }
+                return true;
+            })
+        );
+    }
+}`
