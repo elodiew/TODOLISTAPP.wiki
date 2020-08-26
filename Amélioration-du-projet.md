@@ -8,6 +8,7 @@ Liste des différentes améliorations apportées au code de l'application :
 
 2 [Simplification du code](#simplification-code)
 * [Suppression code inutile](#supp-code-inutile)
+* [Boucle inutile](#boucle-inutile)
 
 
 
@@ -81,6 +82,7 @@ Suppression code inutile
 
 Nous avons ici fait des améliorations au niveau de la synthaxe du code. Dans tous les cas, le projet fonctionne mais nos changements améliorent la qualité du code.
 
+### boucle-inutile
 Une boucle inutile
 L'amélioration ici a été de supprimer la boucle forEach qui servait simplement à afficher un console.log de l'élément supprimé.
 
