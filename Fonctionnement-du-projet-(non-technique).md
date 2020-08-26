@@ -15,13 +15,12 @@ Avec cette application, vous pourrez :
 
 ***
 ### Ajouter-une-tâche
-Explications en vidéo 📹
+Explications en vidéo 📹.
 Pour ajouter une tâche il vous suffit d'écrire quelque chose à faire dans le champ What needs to be done ? et d'appuyer sur la touche Entrée. La tâche s'ajoute ensuite à votre liste existante.
 
 
 ***
 ### Editer-une-tâche
-Explications en vidéo 📹
 
 Pour éditer une tâche, double cliquez sur la tâche et commencez à éditer. Appuyer sur Entrée pour valider.
 
