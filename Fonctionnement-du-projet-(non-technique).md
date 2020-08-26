@@ -7,7 +7,7 @@ Avec cette application, vous pourrez :
 - [Ajouter une tâche](#Ajouter-une-tâche)
 - [Éditer une tâche](#Editer-une-tâche)
 - [Supprimer une tâche](#Supprimer-une-tâche)
-- Terminer une tâche
+- [Terminer une tâche](#terminer-une-tâche)
 - Afficher toutes les tâches terminées
 - Afficher toutes les tâches actives
 - Supprimer toutes les tâches terminées
@@ -29,4 +29,10 @@ Pour éditer une tâche, double cliquez sur la tâche et commencez à éditer. A
 ![Explications en vidéo 📹](https://avisrestaurant.elodie-devgirl.com/img/gif/supp-tache.gif)Pour supprimer une tâche, passez le curseur de la souris sur la tache à supprimer et cliquez sur la croix qui apparait en face de votre tâche.
 
 Attention : l'action de supprimer une tâche est irréversible.
+
+***
+### terminer-une-tâche
+![Explications en vidéo 📹](https://avisrestaurant.elodie-devgirl.com/img/gif/terminer-une-tache.gif)Pour marquer une tâche comme terminée, appuyez sur le rond à gauche de votre tâche. Si tout s'est bien passé, votre tâche se barre et prend un aspect grisé. Le rond quant à lui passe en vert.
+
+Vous pouvez à tout moment revenir en arrière et décocher une tâche si celle-ci n'est finalement pas terminée.
 
