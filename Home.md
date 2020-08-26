@@ -14,8 +14,8 @@
 * [Supprimer les tâches terminées](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#Supprimer-toutes-les-tâches-terminées)
 
 2 Documentation technique
-* [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#terminer-une-tâche)
+* [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
 
 3 Explications de l'audit
-* [Résultats](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#terminer-une-tâche)
-* [Conclusions](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#terminer-une-tâche)
+* [Résultats](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
+* [Conclusions](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
