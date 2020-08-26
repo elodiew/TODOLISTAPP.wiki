@@ -33,7 +33,7 @@ Ce bug empêchait tout simplement la création de nouvelles tâches.
 
 ***
 
-### ## store-js
+### store-js
 store.js - save() - Création des ID
 
 La création des ID n'est pas un bug mais pourrait le devenir car la façon de créer l'identifiant ne le rend pas unique. Et si deux identifiants étaient amenés à être identique, il y aurait un bug.
