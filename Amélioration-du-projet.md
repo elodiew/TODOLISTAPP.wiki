@@ -8,8 +8,10 @@ Liste des différentes améliorations apportées au code de l'application :
 
 **2 [Simplification du code](#simplification-code)**
 * [Suppression code inutile](#supp-code-inutile)
+
 * [Boucle inutile](#boucle-inutile)
 * * [controller.js - removeItem() #158](#remove-item)
+
 * [Des conditions améliorées](#conditions-ameliorer)
 * * [controller.js - addItem() #97](#add-item)
 * * [store.js - find() #36](#find)
