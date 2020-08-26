@@ -2,11 +2,11 @@ Amélioration du code
 
 Liste des différentes améliorations apportées au code de l'application :
 
-1 [Correction des bugs](#Correction-des-bugs)
+**1 [Correction des bugs](#Correction-des-bugs)**
 *  [controller.js - addItem() - Faute de frappe](#controller-js)
 *  [store.js - save() - Création des ID](#store-js)
 
-2 [Simplification du code](#simplification-code)
+**2 [Simplification du code](#simplification-code)**
 * [Suppression code inutile](#supp-code-inutile)
 * [Boucle inutile](#boucle-inutile)
 * * [controller.js - removeItem() #158](#remove-item)
@@ -17,7 +17,7 @@ Liste des différentes améliorations apportées au code de l'application :
 * * [view.js - _editItem() #80](#edit-item)
 * * [view.js - _editItemDone() #101](#edit-item-done)
 
-* [Refactorisation de la méthode bind()](#refacto-bind)
+*** [Refactorisation de la méthode bind()](#refacto-bind)**
 * * [view.js - bind() #214](#bind)
 
 
