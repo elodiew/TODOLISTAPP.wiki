@@ -91,7 +91,7 @@ Au lieu de ça, nous avons ajouté ce console.log directement dans la méthode r
 ### remove-item
 controller.js - removeItem() #158
 
-Code initial :
+**Code initial :**
 
 
     `Controller.prototype.removeItem = function (id) {
@@ -115,7 +115,7 @@ Code initial :
 };
 `
 
-Code amélioré:
+**Code amélioré:**
 
     `removeItem(id) {
         var self = this;
