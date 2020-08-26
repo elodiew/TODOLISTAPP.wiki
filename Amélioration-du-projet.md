@@ -13,6 +13,14 @@ Liste des différentes améliorations apportées au code de l'application :
 * [Des conditions améliorées](#conditions-ameliorer)
 * * [controller.js - addItem() #97](#add-item)
 * * [store.js - find() #36](#find)
+* * [view.js - _elementComplete() #60](#element-completed)
+* * [view.js - _editItem() #80](#edit-item)
+* * [view.js - _editItemDone() #101](#edit-item-done)
+
+* [Refactorisation de la méthode bind()](#refacto-bind)
+* * [view.js - bind() #214](#bind)
+
+
 
 
 ***
@@ -221,3 +229,229 @@ store.js - find() #36
         );
     }
 }`
+
+
+***
+
+### element-completed
+view.js - _elementComplete() #60
+
+**Code initial :**
+
+    `View.prototype._elementComplete = function (id, completed) {
+        var listItem = qs('[data-id="' + id + '"]');
+
+     if (!listItem) {
+        return;
+    }
+
+     listItem.className = completed ? 'completed' : '';
+
+    // In case it was toggled from an event and not by clicking the checkbox
+    qs('input', listItem).checked = completed;
+};`
+
+**Code amélioré :**
+
+    `_elementComplete(id, completed) {
+    var listItem = qs('[data-id="' + id + '"]');
+
+    if (listItem) {
+        listItem.className = completed ? 'completed' : '';
+        // On définit la tâche comme terminée par défaut
+        qs('input', listItem).checked = completed;
+    }
+}`
+
+
+***
+
+### edit-item
+view.js - _editItem() #80
+
+**Code initial :**
+
+    `View.prototype._editItem = function (id, title) {
+    var listItem = qs('[data-id="' + id + '"]');
+
+    if (!listItem) {
+        return;
+    }
+
+    listItem.className = listItem.className + ' editing';
+
+    var input = document.createElement('input');
+    input.className = 'edit';
+
+    listItem.appendChild(input);
+    input.focus();
+    input.value = title;
+};`
+
+
+**Code amélioré :**
+
+    `_editItem(id, title) {
+    var listItem = qs('[data-id="' + id + '"]');
+
+    if (listItem) {
+        listItem.className = listItem.className + ' editing';
+        var input = document.createElement('input');
+        input.className = 'edit';
+        listItem.appendChild(input);
+        input.focus();
+        input.value = title;
+    }
+}`
+
+
+***
+### edit-item-done
+view.js - _editItemDone() #101
+
+**Code initial :**
+
+    `View.prototype._editItemDone = function (id, title) {
+    var listItem = qs('[data-id="' + id + '"]');
+
+    if (!listItem) {
+        return;
+    }
+
+    var input = qs('input.edit', listItem);
+    listItem.removeChild(input);
+
+    listItem.className = listItem.className.replace('editing', '');
+
+    qsa('label', listItem).forEach(function (label) {
+        label.textContent = title;
+    });
+};`
+
+**Code amélioré :**
+
+    `_editItemDone(id, title) {
+    var listItem = qs('[data-id="' + id + '"]');
+
+    if (listItem) {
+        var input = qs('input.edit', listItem);
+        listItem.removeChild(input);
+        listItem.className = listItem.className.replace('editing', '');
+        qsa('label', listItem).forEach(function(label) {
+            label.textContent = title;
+        });
+    }
+}`
+
+
+***
+
+## Refactorisation de la méthode bind()
+
+Nous avons remplacé les conditions if else if par un traitement switch. Ce choix à plusieurs avantages :
+
+* Lisibilité du code
+* Maintenabilité du code
+* Performance du traitement
+* A plus grande échelle, ce choix améliorerait surement les performances d'un projet.
+
+### refacto-bind
+
+### bind
+view.js - bind() #214
+
+**Code initial : ***
+
+    `View.prototype.bind = function (event, handler) {
+    var self = this;
+    if (event === 'newTodo') {
+        $on(self.$newTodo, 'change', function () {
+            handler(self.$newTodo.value);
+        });
+
+    } else if (event === 'removeCompleted') {
+        $on(self.$clearCompleted, 'click', function () {
+            handler();
+        });
+
+    } else if (event === 'toggleAll') {
+        $on(self.$toggleAll, 'click', function () {
+            handler({completed: this.checked});
+        });
+
+    } else if (event === 'itemEdit') {
+        $delegate(self.$todoList, 'li label', 'dblclick', function () {
+            handler({id: self._itemId(this)});
+        });
+
+    } else if (event === 'itemRemove') {
+        $delegate(self.$todoList, '.destroy', 'click', function () {
+            handler({id: self._itemId(this)});
+        });
+
+    } else if (event === 'itemToggle') {
+        $delegate(self.$todoList, '.toggle', 'click', function () {
+            handler({
+                id: self._itemId(this),
+                completed: this.checked
+            });
+        });
+
+    } else if (event === 'itemEditDone') {
+        self._bindItemEditDone(handler);
+
+    } else if (event === 'itemEditCancel') {
+        self._bindItemEditCancel(handler);
+    }
+};`
+
+
+**Code amélioré : ***
+
+    `bind(event, handler) {
+    var self = this;
+    // amélioration
+    switch (event) {
+        case 'newTodo':
+            $on(self.$newTodo, 'change', function() {
+                handler(self.$newTodo.value);
+            });
+            break;
+        case 'removeCompleted':
+            $on(self.$clearCompleted, 'click', function() {
+                handler();
+            });
+            break;
+        case 'toggleAll':
+            $on(self.$toggleAll, 'click', function() {
+                handler({ completed: this.checked });
+            });
+            break;
+        case 'itemEdit':
+            $delegate(self.$todoList, 'li label', 'dblclick', function() {
+                handler({ id: self._itemId(this) });
+            });
+            break;
+        case 'itemRemove':
+            $delegate(self.$todoList, '.destroy', 'click', function() {
+                handler({ id: self._itemId(this) });
+            });
+            break;
+        case 'itemToggle':
+            $delegate(self.$todoList, '.toggle', 'click', function() {
+                handler({
+                    id: self._itemId(this),
+                    completed: this.checked,
+                });
+            });
+            break;
+        case 'itemEditDone':
+            self._bindItemEditDone(handler);
+            break;
+        case 'itemEditCancel':
+            self._bindItemEditCancel(handler);
+            break;
+    }
+}`
+
+
