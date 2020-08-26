@@ -1,8 +1,7 @@
-**# [TO DO LIST APP](https://avisrestaurant.elodie-devgirl.com/)**
-- Documentation
+**# [TO DO LIST APP](https://avisrestaurant.elodie-devgirl.com/)** # **- Documentation**
 ![](https://avisrestaurant.elodie-devgirl.com/img/TODOLISTAPP.png)
 
-Sommaire
+**Sommaire**
 Fonctionnement du projet (non technique)
 Ajouter une tâche
 Supprimer une tâche
