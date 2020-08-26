@@ -1,11 +1,13 @@
 Amélioration du code
 
 Liste des différentes améliorations apportées au code de l'application :
-- [Correction des bugs](#)
-
+1 [Correction des bugs](#)
+> [controller.js - addItem() - Faute de frappe](#controller-js)
 
 ## Correction des bugs
-## controller.js - addItem() - Faute de frappe.
+## controller.js - addItem() - Faute de frappe.- 
+[controller.js - addItem() - Faute de frappe](#controller-js)
+
 Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode addItem() (adddItem()). 
 
 Ce bug empêchait tout simplement la création de nouvelles tâches.
