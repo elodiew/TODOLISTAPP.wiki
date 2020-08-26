@@ -141,3 +141,30 @@ Les 5 cas suivant présentent une amélioration de la syntaxe du code. Au lieu d
 controller.js - addItem() #97
 
 **Code initial :**
+
+
+    `Controller.prototype.adddItem = function (title) {
+        var self = this;
+
+    if (title.trim() === '') {
+        return;
+    }
+
+     self.model.create(title, function () {
+        self.view.render('clearNewTodo');
+        self._filter(true);
+    });
+};`
+
+**Code amélioré :**
+
+    `addItem(title) {
+        var self = this;
+
+     if (title.trim() !== '') {
+        self.model.create(title, function() {
+            self.view.render('clearNewTodo');
+            self._filter(true);
+        });
+    }
+}`
