@@ -7,9 +7,11 @@ Liste des différentes améliorations apportées au code de l'application :
 *  [store.js - save() - Création des ID](#store-js)
 
 
+### Correction des bugs
+[Correction des bugs.](#controller-js)
 
-## Correction des bugs
-## controller.js - addItem() - Faute de frappe. 
+### controller.js - addItem() - Faute de frappe. 
+[controller.js - addItem() - Faute de frappe.](#store-js)
 
 Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode addItem() (adddItem()). 
 
