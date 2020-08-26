@@ -31,6 +31,8 @@ Ce bug empêchait tout simplement la création de nouvelles tâches.
 		});
 	};`
 
+***
+
 ### store-js
 store.js - save() - Création des ID
 
@@ -65,3 +67,6 @@ Pour corriger celà, il est possible d'utiliser une méthode basée sur la gén�
         callback.call(this, [updateData]);
     }
 }`
+
+
+***
