@@ -5,8 +5,8 @@
 
 ***
 1 [Fonctionnement du projet (non technique)](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique))
-> i [Ajouter une tâche](#Ajouter-une-tâche)
-> ii Ajouter une tâche
+* [Ajouter une tâche](#Ajouter-une-tâche)
+* Ajouter une tâche
 > iii Supprimer une tâche
 > iv Terminer une tâche
 > v Montrer toutes les tâches actives
