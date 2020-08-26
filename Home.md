@@ -14,6 +14,8 @@
 * [Montrer toutes les todos terminées](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#Afficher-toutes-les-tâches-terminées)
 * [Supprimer les tâches terminées](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#Supprimer-toutes-les-tâches-terminées)
 
+    *[Amélioration du projet](https://github.com/elodiew/todo-list-app/wiki/Am%C3%A9lioration-du-projet)**
+
 **2 Documentation technique**
 * [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
 
