@@ -79,6 +79,52 @@ Pour corriger celà, il est possible d'utiliser une méthode basée sur la gén�
 ### supp-code-inutile
 Suppression code inutile
 
+Nous avons ici fait des améliorations au niveau de la synthaxe du code. Dans tous les cas, le projet fonctionne mais nos changements améliorent la qualité du code.
+
+Une boucle inutile
+L'amélioration ici a été de supprimer la boucle forEach qui servait simplement à afficher un console.log de l'élément supprimé.
+
+Au lieu de ça, nous avons ajouté ce console.log directement dans la méthode remove du modèle. Grâce à cette amélioration, nous économisons une boucle et un traitement inutile.
+
+controller.js - removeItem() #158
+Code initial :
 
 
+    `Controller.prototype.editItemSave = function (id, title) {
+		var self = this;
+
+		while (title[0] === " ") {
+			title = title.slice(1);
+		}
+
+		while (title[title.length-1] === " ") {
+			title = title.slice(0, -1);
+		}
+
+		if (title.length !== 0) {
+			self.model.update(id, {title: title}, function () {
+				self.view.render('editItemDone', {id: id, title: title});
+			});
+		} else {
+			self.removeItem(id);
+		}
+	};
+`
+
+Code améliorer:
+
+    `removeItem(id) {
+			let self = this;
+			let items;
+			self.model.read(function (data) {
+				items = data;
+			});
+
+			self.model.remove(id, function () {
+				self.view.render('removeItem', id);
+				console.log("Element with ID: " + id + " has been removed.");
+			});
+
+			self._filter();
+		};`
 
