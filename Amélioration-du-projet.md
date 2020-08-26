@@ -2,10 +2,10 @@ Amélioration du code
 
 Liste des différentes améliorations apportées au code de l'application :
 
-1 [Correction des bugs](#)
+1 [Correction des bugs](#correction-bug)
 > [controller.js - addItem() - Faute de frappe](#controller-js)
 
-## Correction des bugs
+## Correction des bugs (#correction-bug)
 ## controller.js - addItem() - Faute de frappe.- 
 [controller.js - addItem() - Faute de frappe](#controller-js)
 
