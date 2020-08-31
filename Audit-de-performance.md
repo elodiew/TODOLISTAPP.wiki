@@ -108,7 +108,7 @@ Mais également aussi pour être mieux référencé et positionné par l’algor
 Cela évite aussi  d’avoir un label « non sécuriser » à l’affichage de notre site web.
 
 **jQuery:**
-
+La nouvelle version de jQuery, est actuellement la version 3.5.1
 Sur l'application todolistme.net, la version de jQuery utilisé est obsolète et contient des failles de sécurité. C'est encore une fois contraignant par rapport à la gestion des données sensibles des utilisateurs.
 
 Cela nous permet d'introduire dans cet audit le concept de gestion des paquets utilisé dans une application. Une fois en production, une application doit toujours être surveillée pour maintenir à jour les versions des librairies js ou css utilisées. C'est déjà le cas sur notre application, qui est construite avec la gestion des dépendances de NodeJS.
