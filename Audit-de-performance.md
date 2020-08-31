@@ -102,7 +102,10 @@ Concrètement la minification d'un fichier permet de supprimer les espaces et le
 
 **HTTPS:**
 
-Un point faible des deux applications est qu'elle ne charge pas dans un canal sécurisé comme le https. Il n'est pas forcément nécessaire de passer toutes les applications et sites en https mais dans le cas où on traite et enregistre des todos qui peuvent comporter des données sensibles (mot de passe, email etc...), il est nécessaire de charger les ressources sur un canal sécurisé.
+Un point faible de l’application todolistme.net et qu’elle ne se charge pas dans un canal sécurisé comme le HTTPS. Il n’est pas forcément nécessaire de passer toutes les applications et sites en https, mais dans le cas ou on traite et enregistre des todos qui peuvent comporter des données sensibles (mot de passe, email etc…), il est nécessaires de charger les ressources sur un canal sécurisé.
+Nous avons donc pour notre application effectuer un passage en HTTPS.
+Mais également aussi pour être mieux référencé et positionné par l’algorithme de Google.
+Cela évite aussi  d’avoir un label « non sécuriser » à l’affichage de notre site web.
 
 **jQuery:**
 
