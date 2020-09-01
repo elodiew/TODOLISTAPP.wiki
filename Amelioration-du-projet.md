@@ -22,6 +22,7 @@ Liste des différentes améliorations apportées au code de l'application :
 * [Refactorisation de la méthode bind()](#refacto-bind)
      * [view.js - bind() #214](#bind)
 
+**3 [Passage du projet sous Webpack](#passage-sous-webpack)**
 
 
 
@@ -360,7 +361,7 @@ Nous avons remplacé les conditions if else if par un traitement switch. Ce choi
 
 ### refacto-bind
 
-### bind
+### bind 
 view.js - bind() #214
 
 **Code initial : ***
@@ -459,6 +460,7 @@ view.js - bind() #214
 
 ***
 
+### passage-sous-webpack
 
 ### Passage du projet sous Webpack 4
 
