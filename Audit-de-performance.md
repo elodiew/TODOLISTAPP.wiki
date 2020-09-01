@@ -61,7 +61,7 @@ Par défaut, notre application ne charge pas de publicité.
 
 ***
 
-## Relevés de performance avec l'outil "Audit" de Chrome Dev Tools
+## Relevés de performance avec l'outil "Lighthouse" de Chrome Dev Tools
 
 Pour visualiser les résultats des tests de performance réalisés par Google, vous pouvez suivre les liens suivants :
 
