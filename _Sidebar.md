@@ -1,4 +1,4 @@
 [Documentation technique](https://todolistapp.elodie-devgirl.com/docs/)
 [Amelioration du projet](https://github.com/elodiew/todo-list-app/wiki/Amelioration-du-projet)
-[Documentation technique](https://todolistapp.elodie-devgirl.com/docs/)
-[Documentation technique](https://todolistapp.elodie-devgirl.com/docs/)
+[Audit de performance](https://github.com/elodiew/todo-list-app/wiki/Audit-de-performance)
+[Fonctionnement du projet (non-technique)](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique))
