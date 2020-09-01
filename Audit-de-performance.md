@@ -71,7 +71,7 @@ Pour visualiser les résultats des tests de performance réalisés par Google, v
 
 [TODOLIST APP](https://todolistapp.elodie-devgirl.com/audit/Todolist.html)
 
-[TODOLIST APP ( avec Webpack )](https://todolistapp.elodie-devgirl.com/audit/TODOLIST-WEBPACK)
+[TODOLIST APP ( avec Webpack )](https://todolistapp.elodie-devgirl.com/audit/todolist-webpack)
 
 
 ***
@@ -126,4 +126,4 @@ Une amélioration possible de notre application serait d'utilisé Webpack, le ge
 * Lors du développement : avoir une gestion des erreurs plus efficaces (couplé à nos tests unitaires)
 * Le code de l'application serait plus maintenable
 
-Vous pouvez observer une version de l'application en Webpack ici ainsi que le code optimisé
+Vous pouvez observer une version de l'application en Webpack [ICI](https://todolistapp.elodie-devgirl.com/) ainsi que le code optimisé
