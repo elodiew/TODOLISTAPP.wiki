@@ -457,6 +457,8 @@ view.js - bind() #214
     }
 }`
 
+***
+
 
 ### Passage du projet sous Webpack 4
 
