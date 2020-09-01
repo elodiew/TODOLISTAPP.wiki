@@ -458,3 +458,10 @@ view.js - bind() #214
 }`
 
 
+### Passage du projet sous Webpack 4
+
+Pour les besoins de notre audit de performance, nous avons testé une configuration du projet sous Webpack 4. Il s'avère que le projet est beaucoup plus performant et maintenable sous Webpack. Il s'agit donc d'une amélioration que vous pouvez consulter ici :
+
+* Le code du projet sous webpack
+* Le projet en ligne sous webpack
+
