@@ -16,7 +16,8 @@
 
     * [Amélioration du projet](https://github.com/elodiew/todo-list-app/wiki/Amelioration-du-projet)
 
-**2 Documentation technique**
+**2 [Documentation technique](https://todolistapp.elodie-devgirl.com/docs/)**
+
 **3 [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)**
 
 * Explications de l'audit
