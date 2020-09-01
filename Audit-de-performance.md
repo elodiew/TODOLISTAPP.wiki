@@ -110,6 +110,7 @@ Mais également aussi pour être mieux référencé et positionné par l’algor
 Cela évite aussi  d’avoir un label « non sécuriser » à l’affichage de notre site web.
 
 **jQuery:**
+
 La nouvelle version de jQuery, est actuellement la version 3.5.1
 Sur l'application todolistme.net, la version de jQuery utilisé est obsolète et contient des failles de sécurité. C'est encore une fois contraignant par rapport à la gestion des données sensibles des utilisateurs.
 
