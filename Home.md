@@ -18,8 +18,8 @@
 
 **2 [Documentation technique](https://todolistapp.elodie-devgirl.com/docs/)**
 
-**3 [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)**
+**3 [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Audit-de-performance)**
 
-* Explications de l'audit
+* [Explications de l'audit](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
 * [Résultats](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
 * [Conclusions](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
