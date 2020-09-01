@@ -17,8 +17,8 @@
     * [Amélioration du projet](https://github.com/elodiew/todo-list-app/wiki/Amelioration-du-projet)
 
 **2 Documentation technique**
-* [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
+**3 [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)**
 
-**3 Explications de l'audit**
+* Explications de l'audit
 * [Résultats](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
 * [Conclusions](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
