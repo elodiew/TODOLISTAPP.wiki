@@ -20,6 +20,7 @@
 
 **3 [Audit de l'application et d'un concurrent direct](https://github.com/elodiew/todo-list-app/wiki/Audit-de-performance)**
 
+**1 [Explication du test de performance](#explication-du-test-de-performance)**
 * [Explications de l'audit](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
 * [Résultats](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
 * [Conclusions](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique)#)
