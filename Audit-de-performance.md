@@ -127,5 +127,3 @@ Une amélioration possible de notre application serait d'utilisé Webpack, le ge
 * Le code de l'application serait plus maintenable
 
 Vous pouvez observer une version de l'application en Webpack ici ainsi que le code optimisé
-
-A titre de comparaison, vous pouvez aussi observer le résultat de l'audit de Chrome Dev Tools
