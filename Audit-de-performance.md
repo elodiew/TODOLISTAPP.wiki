@@ -114,3 +114,15 @@ La nouvelle version de jQuery, est actuellement la version 3.5.1
 Sur l'application todolistme.net, la version de jQuery utilisé est obsolète et contient des failles de sécurité. C'est encore une fois contraignant par rapport à la gestion des données sensibles des utilisateurs.
 
 Cela nous permet d'introduire dans cet audit le concept de gestion des paquets utilisé dans une application. Une fois en production, une application doit toujours être surveillée pour maintenir à jour les versions des librairies js ou css utilisées. C'est déjà le cas sur notre application, qui est construite avec la gestion des dépendances de NodeJS.
+
+**Webpack, une amélioration ?**
+
+Une amélioration possible de notre application serait d'utilisé Webpack, le gestionnaire de module qui nous permettrait de rectifier plusieurs choses sur l'application :
+	•	Minifier le JS et le CSS
+	•	Diminuer le nombre de requête dans le fichier index.html
+	•	Pouvoir utiliser le lazyLoading qui permet de charger seulement le code quand on en a besoin (augmentation des performances)
+	•	Avoir un système de cache plus efficace
+	•	Lors du développement : avoir une gestion des erreurs plus efficaces (couplé à nos tests unitaires)
+	•	Le code de l'application serait plus maintenable
+Vous pouvez observer une version de l'application en Webpack ici ainsi que le code optimisé
+A titre de comparaison, vous pouvez aussi observer le résultat de l'audit de Chrome Dev Tools
