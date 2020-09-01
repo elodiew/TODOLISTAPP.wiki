@@ -6,7 +6,6 @@ Pour plus de fidélité au niveau des tests de performance, nous avons hébergé
 
 A l'adresse suivante: [TODOLISTAPP](https://todolistapp.elodie-devgirl.com/)
 
-### Explication du test de performance
 **1 [Explication du test de performance](#explication-du-test-de-performance)**
 
 
