@@ -461,7 +461,7 @@ view.js - bind() #214
 }`
 
 ***
-### [Amélioration du projet](#Amelioration-du-projet)
+### Amelioration-du-projet
 
 ### Amélioration du projet
 
