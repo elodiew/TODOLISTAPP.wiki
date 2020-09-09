@@ -481,8 +481,5 @@ Nous avons également pensé au SEO pour l’optimisation de l’application en 
 
 ### Passage du projet sous Webpack 4
 
-Pour les besoins de notre audit de performance, nous avons testé une configuration du projet sous Webpack 4. Il s'avère que le projet est beaucoup plus performant et maintenable sous Webpack. Il s'agit donc d'une amélioration que vous pouvez consulter ici :
-
-* Le code du projet sous webpack
-* Le projet en ligne sous webpack
+Pour les besoins de notre audit de performance, nous avons testé une configuration du projet sous Webpack 4. Il s'avère que le projet est beaucoup plus performant et maintenable sous Webpack. Il s'agit donc d'une amélioration que vous pouvez consulter [ici](https://github.com/elodiew/todo-list-app)
 
