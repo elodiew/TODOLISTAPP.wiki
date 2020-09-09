@@ -22,6 +22,8 @@ Liste des différentes améliorations apportées au code de l'application :
 * [Refactorisation de la méthode bind()](#refacto-bind)
      * [view.js - bind() #214](#bind)
 
+**3 [Amélioration du projet](#Amelioration-du-projet)**
+
 **3 [Passage du projet sous Webpack](#passage-sous-webpack)**
 
 
@@ -459,11 +461,13 @@ view.js - bind() #214
 }`
 
 ***
+### [Amélioration du projet](#Amelioration-du-projet)
 
-Nous avons créé une documentation utilisateur que vous pouvez voir ici ******
+### Amélioration du projet
 
-Mais également une documentation technique que vous pouvez voir ici *******
+Nous avons créé une documentation utilisateur que vous pouvez voir [ici](https://github.com/elodiew/todo-list-app/wiki/Fonctionnement-du-projet-(non-technique))
 
+Mais également une documentation technique que vous pouvez voir [ici](https://todolistapp.elodie-devgirl.com/docs/)
 La documentation technique a étais réaliser avec [JsDoc](https://jsdoc.app/) et [DocDash](https://www.npmjs.com/package/docdash)
 
 Nous avons avant repenser le Design de toute l’application pour une meilleure expérience utilisateur, et rajouter certaine fonctionnalités pour la scalabilité de l'application. 
