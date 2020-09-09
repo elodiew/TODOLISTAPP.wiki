@@ -460,6 +460,19 @@ view.js - bind() #214
 
 ***
 
+Nous avons créé une documentation utilisateur que vous pouvez voir ici ******
+
+Mais également une documentation technique que vous pouvez voir ici *******
+
+La documentation technique a étais réaliser avec [JsDoc](https://jsdoc.app/) et [DocDash](https://www.npmjs.com/package/docdash)
+
+Nous avons avant repenser le Design de toute l’application pour une meilleure expérience utilisateur, et rajouter certaine fonctionnalités pour la scalabilité de l'application. 
+
+Nous avons également pensé au Responsive Design de l’application.
+
+Nous avons également pensé au SEO pour l’optimisation de l’application en rajoutant des balises et méta description dans notre code.
+
+
 ### passage-sous-webpack
 
 ### Passage du projet sous Webpack 4
