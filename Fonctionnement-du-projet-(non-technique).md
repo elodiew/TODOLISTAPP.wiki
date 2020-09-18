@@ -24,13 +24,13 @@ Pour ajouter une tâche il vous suffit d'écrire quelque chose à faire dans le 
 ***
 ### Editer-une-tâche
 Explications en vidéo 📹.
-![Éditer une tâche](https://avisrestaurant.elodie-devgirl.com/img/gif/edit-tache.gif)
+![Éditer une tâche](https://todolistapp.elodie-devgirl.com/docs/img/gif/edit-tache)
 Pour éditer une tâche, double cliquez sur la tâche et commencez à éditer. Appuyer sur Entrée pour valider.
 
 ***
 ### Supprimer-une-tâche
 Explications en vidéo 📹
-![Supprimer une tâche](https://avisrestaurant.elodie-devgirl.com/img/gif/supp-tache.gif)Pour supprimer une tâche, passez le curseur de la souris sur la tache à supprimer et cliquez sur la croix qui apparait en face de votre tâche.
+![Supprimer une tâche](https://todolistapp.elodie-devgirl.com/docs/img/gif/supp-tache)Pour supprimer une tâche, passez le curseur de la souris sur la tache à supprimer et cliquez sur la croix qui apparait en face de votre tâche.
 
 Attention : l'action de supprimer une tâche est irréversible.
 
