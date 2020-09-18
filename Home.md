@@ -1,6 +1,6 @@
-**# [TO DO LIST APP](https://avisrestaurant.elodie-devgirl.com/)** **- Documentation**
+**# [TO DO LIST APP](https://todolistapp.elodie-devgirl.com/)** **- Documentation**
 =============
-![](https://avisrestaurant.elodie-devgirl.com/img/TODOLISTAPP.png)
+![](https://todolistapp.elodie-devgirl.com/docs/img/app-todolist)
 
 **Sommaire**
 
