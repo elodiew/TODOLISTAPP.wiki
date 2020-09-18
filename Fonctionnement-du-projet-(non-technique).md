@@ -17,7 +17,7 @@ Toutes les tâches que vous ajoutez sont gardées en mémoire dans l'application
 ***
 ### Ajouter-une-tâche
 Explications en vidéo 📹.
-![Ajouter une tâche.](https://avisrestaurant.elodie-devgirl.com/img/gif/Ajout-tache.gif)
+![Ajouter une tâche.](https://todolistapp.elodie-devgirl.com/docs/img/gif/Ajout-tache)
 Pour ajouter une tâche il vous suffit d'écrire quelque chose à faire dans le champ What needs to be done ? et d'appuyer sur la touche Entrée. La tâche s'ajoute ensuite à votre liste existante.
 
 
